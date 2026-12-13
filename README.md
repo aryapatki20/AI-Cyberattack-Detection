@@ -86,6 +86,18 @@ Real-time network traffic monitoring.
 Multi-class cyberattack classification.
 Integration with live network monitoring tools.
 Improved model validation and optimization.
+
+## 🖥️ Project Screenshots
+
+### Main Dashboard
+![Dashboard](screenshots/Screenshot%202026-12-13%20170911.png)
+
+### Detection Results
+![Detection Results](screenshots/Screenshot%202026-12-13%20170934.png)
+
+### Model Evaluation
+![Model Evaluation](screenshots/Screenshot%202026-12-13%20170951.png)
+
 👩‍💻 Author
 Arya Patki
 
